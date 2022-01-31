@@ -79,3 +79,15 @@ Follow the instructions on the client-side program until the message `Please wai
 Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
 
 Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the finger tapping task.
+
+The message `[STATUS] Establishing connections` is printed on the server terminal when the finger tapping task ends.
+
+## Affective task
+
+Similar to the finger tapping task, follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
+Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+
+Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the affective task.
+
+The message `[STATUS] Establishing connections` is printed on the server terminal when the affective task ends.
