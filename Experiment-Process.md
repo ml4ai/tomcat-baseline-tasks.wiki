@@ -24,6 +24,11 @@ The `-a <ip-address>` option can be omitted. The application will use the defaul
 python3 run_server.py -p 6060
 ```
 
+To get the help menu, use the flag `-h`
+```bash
+python3 run_server.py -h
+```
+
 ## Start client-side application
 
 **IMPORTANT:** The experiment must have at least 2 participants and at most 3 participants.
@@ -44,6 +49,11 @@ Similarly, the `-a <ip-address>` option can be omitted. The application will use
 **FOR EXAMPLE:**
 ```bash
 python3 run_client.py -p 6060 -n participant_XXXXX
+```
+
+To get the help menu, use the flag `-h`
+```bash
+python3 run_client.py -h
 ```
 
 *Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
