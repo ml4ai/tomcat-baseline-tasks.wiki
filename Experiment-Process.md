@@ -60,8 +60,8 @@ python3 run_client.py -h
 
 *Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
 
-Verify that the client-side programs have successfully connected to the server by checking the terminal on the server computer for the message
-```
+Verify that the client-side program has successfully connected to the server by checking the terminal on the server computer for the message
+```bash
 Sending replies to [<client_local_ip>, <client_port>]
 Receiving commands from [<client_local_ip>, <client_port>]
 ```
