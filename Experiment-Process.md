@@ -152,7 +152,7 @@ Furthermore, the `-n <ai_name>` option can be omitted. The application will use 
 
 **FOR EXAMPLE:**
 ```bash
-python3 run_client_experimenter.py -p 6060 -n participant_XXXXX
+python3 run_client_ai.py -p 6060
 ```
 then follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
