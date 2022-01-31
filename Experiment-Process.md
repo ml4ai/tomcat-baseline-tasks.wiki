@@ -57,3 +57,5 @@ python3 run_client.py -h
 ```
 
 *Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
+
+# Run the experiment
