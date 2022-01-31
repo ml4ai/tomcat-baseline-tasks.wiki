@@ -70,7 +70,7 @@ Receiving commands from [<client_local_ip>, <client_port>]
 
 **IMPORTANT:** Once a task has started, the whole process must be completed. There is no way to go to a specific point in the experiment process. If a problem occurs, please restart the experiment process from the beginning.
 
-*Note: the message `[INFO] JSON failed to decode message` will occasionally be printed on the server terminal. This is a normal and expected behavior that is caused by the network transmitting incomplete data packages. However, if this message is printed continuously (i.e., taking up the whole screen), please go to [trouble shoot page](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Trouble-Shooting) to handle this problem.*
+*Note: the message `[INFO] JSON failed to decode message` will occasionally be printed on the server terminal. This is a normal and expected behavior that is caused by the network transmitting incomplete data packages, and can be safely ignored. However, if this message is printed continuously (i.e., taking up the whole screen), please go to [trouble shoot page](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Trouble-Shooting) to handle this problem.*
 
 ## Finger tapping task
 
