@@ -110,6 +110,7 @@ If there are odd number of participants, launch the client-side experimenter pro
 ```bash
 python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
 ```
+where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu.
 
 **FOR EXAMPLE:**
 ```bash
@@ -138,8 +139,7 @@ Launch the client-side AI program
 ```bash
 python3 run_client_ai.py -a <ip-address> -p <port> -n <ai_name>
 ```
-
-The AI name option `-n <ai_name>` must include the word `ai` in the name.
+where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu. The AI name option `-n <ai_name>` must include the word `ai` in the name.
 
 **FOR EXAMPLE:**
 ```bash
