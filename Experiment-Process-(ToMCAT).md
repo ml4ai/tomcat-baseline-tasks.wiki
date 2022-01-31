@@ -1,6 +1,6 @@
 # Set up
 
-This is an in-depth guide to setting up ToMCAT baseline tasks program. If you are part of the University of Arizona ToMCAT project, read this [guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process-(ToMCAT)) instead for direct instructions.
+This is a guide with direct instructions for University of Arizona ToMCAT project. If you are not part of the University of Arizona ToMCAT project, please read the [in-depth guide]() instead for more information.
 
 ## Start server-side application
 
