@@ -18,4 +18,6 @@ Open `config.py` file
 
 ## Set screen resolution
 
+Set monitor width to variable `CLIENT_WINDOW_WIDTH` and monitor height to variable `CLIENT_WINDOW_HEIGHT`.
 
+For example: Most Linux and Windows monitors have resolution `CLIENT_WINDOW_WIDTH = 1920` and `CLIENT_WINDOW_HEIGHT = 1080`.
