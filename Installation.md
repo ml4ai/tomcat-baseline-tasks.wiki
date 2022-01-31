@@ -11,3 +11,5 @@ pip3 install -r requirements.txt
 ```bash
 conda install --file requirements.txt
 ```
+
+# Configuration
