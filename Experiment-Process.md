@@ -92,7 +92,7 @@ Once all participants are ready, type the command `close` into the server termin
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the individual affective task ends.
 
-## Affective task team
+## Team affective task
 
 Similar to the individual affective task, follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
