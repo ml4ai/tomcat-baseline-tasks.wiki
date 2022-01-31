@@ -27,3 +27,7 @@ For example: most Linux and Windows monitors have resolution `CLIENT_WINDOW_WIDT
 Set default server local IPv4 address to `DEFAULT_SERVER_ADDR` to eliminate the needs for specifying server IPv4 address when launch server and client-side applications.
 
 For example: set server local IPv4 address to `DEFAULT_SERVER_ADDR = "192.168.0.5"`. Make sure to enclose the address in double quotes `""` to make it a string datatype.
+
+## (Optional) Set update rate
+
+Adjust `UPDATE_RATE` according to hardware capabilities. If the network has trouble catching up with transmitting or the computers have trouble with data processing speed, set update rate lower. If both the network and the computers can transmit and process data with no trouble, then increase the update rate for smoother and better experience.
