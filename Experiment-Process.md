@@ -31,8 +31,6 @@ python3 run_server.py -h
 
 ## Start client-side application
 
-**IMPORTANT:** The experiment must have at least 2 participants and at most 3 participants.
-
 **IMPORTANT:** Launch the client-side application **after** launching the server-side application. 
 
 Launch the client application with
@@ -67,6 +65,8 @@ Receiving commands from [<client_local_ip>, <client_port>]
 ```
 
 # Run the experiment
+
+**IMPORTANT:** The experiment must have at least 2 participants and at most 3 participants.
 
 **IMPORTANT:** Once a task has started, the whole process must be completed. There is no way to go to a specific point in the experiment process. If a problem occurs, please restart the experiment process from the beginning.
 
