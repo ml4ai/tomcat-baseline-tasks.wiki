@@ -1,12 +1,12 @@
 # Install necessary packages
 
-Using `pip`
+With `pip`
 
 ```bash
 pip3 install -r requirements.txt
 ```
 
-Using `conda`
+**OR** with `conda`
 
 ```bash
 conda install --file requirements.txt
