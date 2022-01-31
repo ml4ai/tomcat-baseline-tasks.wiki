@@ -13,3 +13,9 @@ conda install --file requirements.txt
 ```
 
 # Configuration
+
+Open `config.py` file
+
+## Set screen resolution
+
+
