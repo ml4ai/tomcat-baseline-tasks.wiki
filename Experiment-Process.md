@@ -14,6 +14,8 @@ The `-a <ip-address>` option can be omitted. The application will use the defaul
 
 ## Start client-side application
 
+**IMPORTANT**: The experiment must have at least 2 participants and at most 3 participants.
+
 Launch the client-side application **after** launching the server-side application. Launch the client application with
 ```bash
 python3 run_client.py -a <ip-address> -p <port> -n <name>
