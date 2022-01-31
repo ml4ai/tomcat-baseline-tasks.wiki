@@ -33,7 +33,9 @@ python3 run_server.py -h
 
 **IMPORTANT:** The experiment must have at least 2 participants and at most 3 participants.
 
-Launch the client-side application **after** launching the server-side application. Launch the client application with
+**IMPORTANT:** Launch the client-side application **after** launching the server-side application. 
+
+Launch the client application with
 ```bash
 python3 run_client.py -a <ip-address> -p <port> -n <name>
 ```
@@ -58,4 +60,13 @@ python3 run_client.py -h
 
 *Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
 
+Verify that the client-side programs have successfully connected to the server by checking the terminal on the server computer for the message
+```
+Sending replies to [<client_local_ip>, <client_port>]
+Receiving commands from [<client_local_ip>, <client_port>]
+```
+
 # Run the experiment
+
+## Finger tapping task
+
