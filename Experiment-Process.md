@@ -76,4 +76,4 @@ Follow the instructions on the client-side program until the message `Please wai
 
 Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
 
-Once all 
+Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the finger tapping task.
