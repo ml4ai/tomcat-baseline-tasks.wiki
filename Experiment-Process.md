@@ -51,7 +51,7 @@ Similarly, the `-a <ip-address>` option can be omitted. The application will use
 python3 run_client.py -p 6060 -n participant_XXXXX
 ```
 
-**IMPORTANT:** all client-side program name, specified with the option `-n` **must be UNIQUE**.
+**IMPORTANT:** all client-side program name, specified with the option `-n`, **must be UNIQUE**.
 
 To get the help menu, use the flag `-h`
 ```bash
