@@ -1,5 +1,7 @@
 # Set up
 
+This is an in-depth guide to setting up ToMCAT baseline tasks program. If you are part of the University of Arizona ToMCAT project, read this [guide]() instead
+
 ## Start server-side application
 
 The server-side application must run **before** launching client-side application. Launch the server application with
@@ -31,6 +33,11 @@ Launch the client-side application **after** launching the server-side applicati
 python3 run_client.py -a <ip-address> -p <port> -n <name>
 ```
 where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistakened for the IPv4 address of the computer that runs the client-side application), and `<port>` is the port that the server-side application uses on the host computer. Optionally, `-h` flag can be included to show the help menu.
+
+**FOR EXAMPLE:**
+```bash
+
+```
 
 Similarly, the `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
 
