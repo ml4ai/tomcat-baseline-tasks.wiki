@@ -129,3 +129,31 @@ Server terminal displays the message `[INFO] Client <participant_name> is ready`
 Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the individual affective task.
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
+
+## Cooperative ping pong task
+
+Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
+If there are odd number of participants, launch the client-side experimenter program
+```bash
+python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
+```
+
+**FOR EXAMPLE:**
+```bash
+python3 run_client_experimenter.py -a 192.168.0.24 -p 6060 -n experimenter_XXXXX
+```
+
+The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+
+**FOR EXAMPLE:**
+```bash
+python3 run_client_experimenter.py -p 6060 -n participant_XXXXX
+```
+then follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
+Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+
+Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the individual affective task.
+
+The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
