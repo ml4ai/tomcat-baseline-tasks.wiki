@@ -68,8 +68,12 @@ Receiving commands from [<client_local_ip>, <client_port>]
 
 # Run the experiment
 
+**IMPORTANT:** Once a task has started, the whole process must be completed. There is no way to go to a specific point in the experiment process. If a problem occurs, please restart the experiment process from the beginning.
+
 ## Finger tapping task
 
 Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
 Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+
+Once all 
