@@ -8,9 +8,19 @@ python3 run_server.py -a <ip-address> -p <port>
 ```
 where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu.
 
+For example:
+```bash
+python3 run_server.py -a 192.168.0.24 -p 6060
+```
+
 **IMPORTANT**: Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the computer that hosts the server-side application. The server application uses two channels to communicate with each client.
 
 The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+
+For example:
+```bash
+python3 run_server.py -p 6060
+```
 
 ## Start client-side application
 
