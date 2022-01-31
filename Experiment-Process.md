@@ -70,6 +70,8 @@ Receiving commands from [<client_local_ip>, <client_port>]
 
 **IMPORTANT:** Once a task has started, the whole process must be completed. There is no way to go to a specific point in the experiment process. If a problem occurs, please restart the experiment process from the beginning.
 
+*Note: the message `[INFO] JSON failed to decode message` will occasionally be printed on the server terminal. This is a normal and expected behavior that is caused by the network transmitting incomplete data packages. However, if this message is printed continuously (i.e., taking up the whole screen), please go to [trouble shoot page]() to handle this problem.
+
 ## Finger tapping task
 
 Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
