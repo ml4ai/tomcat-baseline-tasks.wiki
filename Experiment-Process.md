@@ -162,4 +162,4 @@ Server terminal displays the message `[INFO] Client <participant_name> is ready`
 
 Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the cooperative ping pong task.
 
-The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
+The message `[STATUS] Establishing connections` is printed on the server terminal when the cooperative ping pong task ends.
