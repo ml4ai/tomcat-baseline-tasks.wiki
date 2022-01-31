@@ -127,7 +127,7 @@ then follow the instructions on the client-side experimenter program until the m
 
 Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the individual affective task.
+Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the competitive ping pong task.
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
 
@@ -158,6 +158,6 @@ then follow the instructions on the client-side experimenter program until the m
 
 Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the individual affective task.
+Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the cooperative ping pong task.
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
