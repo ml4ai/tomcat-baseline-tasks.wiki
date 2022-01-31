@@ -101,3 +101,15 @@ Server terminal displays the message `[INFO] Client <participant_name> is ready`
 Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the team affective task.
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the team affective task ends.
+
+## Competitive ping pong task
+
+Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
+If there are odd number of participants, launch the client-side experimenter program
+```bash
+python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
+```
+
+Follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
