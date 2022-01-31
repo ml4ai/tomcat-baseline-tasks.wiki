@@ -36,9 +36,14 @@ where `<ip-address>` is the local IPv4 address of the *host computer* that runs 
 
 **FOR EXAMPLE:**
 ```bash
-
+python3 run_client.py -a 192.168.0.24 -p 6060 -n participant_XXXXX
 ```
 
 Similarly, the `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+
+**FOR EXAMPLE:**
+```bash
+python3 run_client.py -p 6060 -n participant_XXXXX
+```
 
 *Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
