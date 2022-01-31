@@ -134,17 +134,21 @@ The message `[STATUS] Establishing connections` is printed on the server termina
 
 Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-If there are odd number of participants, launch the client-side experimenter program
+Launch the client-side AI program
 ```bash
-python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
+python3 run_client_ai.py -a <ip-address> -p <port> -n <ai_name>
 ```
+
+The AI name option `-n <ai_name>` must include the word `ai` in the name.
 
 **FOR EXAMPLE:**
 ```bash
-python3 run_client_experimenter.py -a 192.168.0.24 -p 6060 -n experimenter_XXXXX
+python3 run_client_ai.py -a 192.168.0.24 -p 6060 -n ai_XXXXX
 ```
 
-The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`. 
+
+Furthermore, the `-n <ai_name>` option can be omitted. The application will use the default name `ai`.
 
 **FOR EXAMPLE:**
 ```bash
