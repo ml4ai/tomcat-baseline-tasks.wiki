@@ -111,5 +111,17 @@ If there are odd number of participants, launch the client-side experimenter pro
 python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
 ```
 
+**FOR EXAMPLE:**
+```bash
+python3 run_client_experimenter.py -a 192.168.0.24 -p 6060 -n experimenter_XXXXX
+```
+
+The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+
+**FOR EXAMPLE:**
+```bash
+python3 run_client.py -p 6060 -n participant_XXXXX
+```
+
 Follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
