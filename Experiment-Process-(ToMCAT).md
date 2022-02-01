@@ -18,11 +18,11 @@ python3 run_server.py -p 6060
 
 Launch the client application on each participant's iMac by typing the following command on the iMac's terminal
 ```bash
-python3 run_client.py -p 6060 -n <name>
+python3 run_client.py -p 6060 -n <participant_id>
 ```
-where `<name>` is the name to be assigned to the client.
+where `< participant_id >` is the ID of the participant.
 
-**IMPORTANT:** all client-side program `<name>` must be **UNIQUE**.
+**IMPORTANT:** each `< participant_id>` must be **UNIQUE** during the experiment.
 
 **FOR EXAMPLE:**
 ```bash
