@@ -75,60 +75,32 @@ The message `[STATUS] Establishing connections` is printed on the ToM computer's
 
 ## Competitive ping pong task
 
-Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-If there are odd number of participants, launch the client-side experimenter program
+If there are odd number of participants, launch the client-side experimenter program on an unused iMac by typing the following command into that iMac's terminal
+
 ```bash
-python3 run_client_experimenter.py -a <ip-address> -p <port> -n <experimenter_name>
+python3 run_client_experimenter.py -p 6060 -n 00000
 ```
-where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu.
+then follow the instructions on the experimenter iMac until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-**FOR EXAMPLE:**
-```bash
-python3 run_client_experimenter.py -a 192.168.0.24 -p 6060 -n experimenter_XXXXX
-```
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
 
-The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all client-side programs to the competitive ping pong task.
 
-**FOR EXAMPLE:**
-```bash
-python3 run_client_experimenter.py -p 6060 -n participant_XXXXX
-```
-then follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
-
-Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
-
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the competitive ping pong task.
-
-The message `[STATUS] Establishing connections` is printed on the server terminal when the competitive ping pong task ends.
+The message `[STATUS] Establishing connections` is printed on ToM computer's terminal when the competitive ping pong task ends.
 
 ## Cooperative ping pong task
 
-Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Launch the client-side AI program
-```bash
-python3 run_client_ai.py -a <ip-address> -p <port> -n <ai_name>
-```
-where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu. The AI name option `<ai_name>` **must** include the word `ai` in the name.
-
-**FOR EXAMPLE:**
-```bash
-python3 run_client_ai.py -a 192.168.0.24 -p 6060 -n ai_XXXXX
-```
-
-The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`. 
-
-Furthermore, the `-n <ai_name>` option can be omitted. The application will use the default name `ai`.
-
-**FOR EXAMPLE:**
+Launch the ping pong AI program on any computer's terminal. That computer must be connected to the same network as ToM computer and other iMacs
 ```bash
 python3 run_client_ai.py -p 6060
 ```
-then follow the instructions on the client-side experimenter program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the cooperative ping pong task.
+Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the cooperative ping pong task.
 
-The message `[STATUS] Establishing connections` is printed on the server terminal when the cooperative ping pong task ends. Type the command `close` in the server terminal that hosts the server-side program to exit the server-side program.
+The message `[STATUS] Establishing connections` is printed on ToM computer's terminal when the cooperative ping pong task ends. Type the command `close` in ToM computer's terminal to exit the server-side program.
