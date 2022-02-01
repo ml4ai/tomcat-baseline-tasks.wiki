@@ -29,7 +29,7 @@ where `<participant_id>` is the ID of the participant.
 python3 run_client.py -p 6060 -n 01234
 ```
 
-Verify that the client-side program has successfully connected to the server by checking the terminal on ToM computer for the message
+Verify that the client-side program has successfully connected to the server by checking the terminal on ToM computer for the following messages
 ```bash
 Sending replies to [<client_local_ip>, <client_port>]
 Receiving commands from [<client_local_ip>, <client_port>]
