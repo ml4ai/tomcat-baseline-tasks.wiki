@@ -5,7 +5,7 @@ This program runs baseline experiments, which includes finger tapping task, affe
 ## Set up
 
 - Clone this repository to all computers involved in the experiment, which includes a server-hosting computer and client-hosting computers.
-- Follow the [instructions]() for setting up and configuring the programs.
+- Follow the [instructions](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Installation-and-Configuration) for setting up and configuring the programs.
 
 ## Running the experiment
 
