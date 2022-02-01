@@ -19,7 +19,7 @@ python3 run_server.py -h
 
 ## Start client-side application
 
-**IMPORTANT:** Launch the client-side application **after** launching the server-side application. 
+**IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application. 
 
 Launch the client application with
 ```bash
