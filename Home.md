@@ -1,6 +1,4 @@
-# ToMCAT Baseline Tasks
-
-This program runs baseline experiments, which includes finger tapping task, affective task, and ping pong task.
+ToMCAT baseline tasks program runs baseline experiments, which includes finger tapping task, affective task, and ping pong task.
 
 ## Set up
 
