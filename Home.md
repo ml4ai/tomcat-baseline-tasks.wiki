@@ -9,7 +9,7 @@ This program runs baseline experiments, which includes finger tapping task, affe
 
 ## Running the experiment
 
-If you are NOT a part of the University of Arizona ToMCAT project, please read the following [in-depth guide]() to run the experiment.
+If you are NOT a part of the University of Arizona ToMCAT project, please read the following [in-depth guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process) to run the experiment.
 
 If you are a part of the University of Arizona ToMCAT project, please read the following [direct guide]() to run the experiment.
 
