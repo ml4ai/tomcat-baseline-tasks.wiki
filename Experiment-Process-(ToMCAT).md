@@ -12,26 +12,21 @@ python3 run_server.py -p 6060
 
 **IMPORTANT:** Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the computer that hosts the server-side application. The server application uses two channels to communicate with each client.
 
-To get the help menu, use the flag `-h`
-```bash
-python3 run_server.py -h
-```
-
 ## Start client-side application
 
 **IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application. 
 
 Launch the client application with
 ```bash
-python3 run_client.py -a <ip-address> -p <port> -n <name>
+python3 run_client.py -p 6060 -n <name>
 ```
-where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistaken for the IPv4 address of the computer that runs the client-side application), `<port>` is the port that the server-side application uses on the host computer, and `<name>` is the name to be assigned to the client. Optionally, `-h` flag can be included to show the help menu.
+where `<name>` is the name to be assigned to the client.
 
 **IMPORTANT:** all client-side program `<name>` must be **UNIQUE**.
 
 **FOR EXAMPLE:**
 ```bash
-python3 run_client.py -a 192.168.0.24 -p 6060 -n participant_XXXXX
+python3 run_client.py -p 6060 -n 01234
 ```
 
 Similarly, the `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
