@@ -4,7 +4,7 @@ This is a direct guide for the University of Arizona ToMCAT project. If you are 
 
 ## Start server-side application
 
-The server-side application must run **before** launching client-side application. Launch the server application with
+The server-side application must run **BEFORE** launching client-side application. Launch the server application with
 
 ```bash
 python3 run_server.py -p 6060
