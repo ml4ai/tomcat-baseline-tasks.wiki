@@ -37,12 +37,14 @@ Launch the client application with
 ```bash
 python3 run_client.py -a <ip-address> -p <port> -n <name>
 ```
-where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistakened for the IPv4 address of the computer that runs the client-side application), and `<port>` is the port that the server-side application uses on the host computer. Optionally, `-h` flag can be included to show the help menu.
+where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistaken for the IPv4 address of the computer that runs the client-side application), `<port>` is the port that the server-side application uses on the host computer, and `<name>` is the name to be assigned to the client. Optionally, `-h` flag can be included to show the help menu.
 
 **FOR EXAMPLE:**
 ```bash
 python3 run_client.py -a 192.168.0.24 -p 6060 -n participant_XXXXX
 ```
+
+**IMPORTANT:** all client-side program `<name>` **must be UNIQUE**.
 
 Similarly, the `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
 
@@ -50,8 +52,6 @@ Similarly, the `-a <ip-address>` option can be omitted. The application will use
 ```bash
 python3 run_client.py -p 6060 -n participant_XXXXX
 ```
-
-**IMPORTANT:** all client-side program name, specified with the option `-n`, **must be UNIQUE**.
 
 To get the help menu, use the flag `-h`
 ```bash
