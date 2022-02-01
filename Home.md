@@ -13,4 +13,4 @@ If you are NOT a part of the University of Arizona ToMCAT project, please read t
 
 If you are a part of the University of Arizona ToMCAT project, please read the following [direct guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process-(ToMCAT)) to run the experiment.
 
-If you encounter problems, please refer to the [trouble shooting guide]() for further instructions.
+If you encounter problems, please refer to the [trouble shooting guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Trouble-Shooting) for further instructions.
