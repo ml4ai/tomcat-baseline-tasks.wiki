@@ -137,11 +137,11 @@ The message `[STATUS] Establishing connections` is printed on the server termina
 
 Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Launch the client-side AI program
+Launch the ping pong AI program on any computer's terminal. That computer must be connected to the same network as server-hosting computer
 ```bash
 python3 run_client_ai.py -a <ip-address> -p <port> -n <ai_name>
 ```
-where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu. The AI name option `<ai_name>` **must** include the word `ai` in the name.
+where `<ip-address>` is the local IPv4 address of the host computer, `<port>` can be any available port on the host computer, and the AI name option `<ai_name>` **MUST** include the word `ai`. Optionally, `-h` flag can be included to show the help menu.
 
 **FOR EXAMPLE:**
 ```bash
