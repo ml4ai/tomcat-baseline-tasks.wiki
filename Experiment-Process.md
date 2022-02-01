@@ -4,7 +4,7 @@ This is an in-depth guide to setting up ToMCAT baseline tasks program. If you ar
 
 ## Start server-side application
 
-The server-side application must run **before** launching client-side application. Launch the server application with
+The server-side application must run **BEFORE** launching client-side application. Launch the server application with
 ```bash
 python3 run_server.py -a <ip-address> -p <port>
 ```
@@ -31,7 +31,7 @@ python3 run_server.py -h
 
 ## Start client-side application
 
-**IMPORTANT:** Launch the client-side application **after** launching the server-side application. 
+**IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application. 
 
 Launch the client application with
 ```bash
