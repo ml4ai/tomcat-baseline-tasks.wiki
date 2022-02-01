@@ -1,23 +1,45 @@
 # Set up
 
-This is a guide with direct instructions for University of Arizona ToMCAT project. If you are not part of the University of Arizona ToMCAT project, please read the [in-depth guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process) instead for more information.
+This is an in-depth guide to setting up ToMCAT baseline tasks program. If you are part of the University of Arizona ToMCAT project, read the [direct guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process-(ToMCAT)) instead for direct instructions.
 
 ## Start server-side application
 
-The server-side application must run **before** launching client-side application. Launch the server application on the server-side program hosting computer terminal with
+The server-side application must run **before** launching client-side application. Launch the server application with
+```bash
+python3 run_server.py -a <ip-address> -p <port>
+```
+where `<ip-address>` is the local IPv4 address of the host computer, and `<port>` can be any available port on the host computer. Optionally, `-h` flag can be included to show the help menu.
+
+**FOR EXAMPLE:**
+```bash
+python3 run_server.py -a 192.168.0.24 -p 6060
+```
+
+**IMPORTANT:** Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the computer that hosts the server-side application. The server application uses two channels to communicate with each client.
+
+The `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
+
+**FOR EXAMPLE:**
 ```bash
 python3 run_server.py -p 6060
+```
+
+To get the help menu, use the flag `-h`
+```bash
+python3 run_server.py -h
 ```
 
 ## Start client-side application
 
 **IMPORTANT:** Launch the client-side application **after** launching the server-side application. 
 
-Launch the client application on the client-side program hosting computer terminal with
+Launch the client application with
 ```bash
-python3 run_client.py -p 6060 -n <name>
+python3 run_client.py -a <ip-address> -p <port> -n <name>
 ```
-where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistakened for the IPv4 address of the computer that runs the client-side application), and `<port>` is the port that the server-side application uses on the host computer. Optionally, `-h` flag can be included to show the help menu.
+where `<ip-address>` is the local IPv4 address of the *host computer* that runs the server-side application (not to be mistaken for the IPv4 address of the computer that runs the client-side application), `<port>` is the port that the server-side application uses on the host computer, and `<name>` is the name to be assigned to the client. Optionally, `-h` flag can be included to show the help menu.
+
+**IMPORTANT:** all client-side program `<name>` must be **UNIQUE**.
 
 **FOR EXAMPLE:**
 ```bash
@@ -30,8 +52,6 @@ Similarly, the `-a <ip-address>` option can be omitted. The application will use
 ```bash
 python3 run_client.py -p 6060 -n participant_XXXXX
 ```
-
-**IMPORTANT:** all client-side program name, specified with the option `-n`, **must be UNIQUE**.
 
 To get the help menu, use the flag `-h`
 ```bash
