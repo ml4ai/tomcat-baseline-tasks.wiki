@@ -1,1 +1,16 @@
-Welcome to the tomcat-baseline-tasks wiki!
+# ToMCAT Baseline Tasks
+
+This program runs baseline experiments, which includes finger tapping task, affective task, and ping pong task.
+
+## Set up
+
+- Clone this repository to all computers involved in the experiment, which includes a server-hosting computer and client-hosting computers.
+- Follow the [instructions]() for setting up and configuring the programs.
+
+## Running the experiment
+
+If you are NOT a part of the University of Arizona ToMCAT project, please read the following [in-depth guide]() to run the experiment.
+
+If you are a part of the University of Arizona ToMCAT project, please read the following [direct guide]() to run the experiment.
+
+If you encounter problems, please refer to the [trouble shooting guide]() for further instructions.
