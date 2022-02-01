@@ -20,9 +20,9 @@ Launch the client application on each participant's iMac by typing the following
 ```bash
 python3 run_client.py -p 6060 -n <participant_id>
 ```
-where `< participant_id >` is the ID of the participant.
+where `<participant_id>` is the ID of the participant.
 
-**IMPORTANT:** each `< participant_id>` must be **UNIQUE** during the experiment.
+**IMPORTANT:** each `<participant_id>` must be **UNIQUE** during the experiment.
 
 **FOR EXAMPLE:**
 ```bash
