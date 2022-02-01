@@ -4,19 +4,19 @@ This is a direct guide for the University of Arizona ToMCAT project. If you are 
 
 ## Start server-side application
 
-The server-side application must run **BEFORE** launching client-side application. Launch the server application with
+The server-side application must run **BEFORE** launching client-side application. Launch the server application by typing the following commands on the ToM computer's terminal
 
 ```bash
 python3 run_server.py -p 6060
 ```
 
-**IMPORTANT:** Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the computer that hosts the server-side application. The server application uses two channels to communicate with each client.
+**IMPORTANT:** Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the ToM computer. The server application uses two channels to communicate with each client.
 
 ## Start client-side application
 
 **IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application. 
 
-Launch the client application with
+Launch the client application on each participant's iMac by typing the following command on the iMac's terminal
 ```bash
 python3 run_client.py -p 6060 -n <name>
 ```
@@ -29,21 +29,7 @@ where `<name>` is the name to be assigned to the client.
 python3 run_client.py -p 6060 -n 01234
 ```
 
-Similarly, the `-a <ip-address>` option can be omitted. The application will use the default IP address specified by `DEFAULT_SERVER_ADDR` in `common/config.py`.
-
-**FOR EXAMPLE:**
-```bash
-python3 run_client.py -p 6060 -n participant_XXXXX
-```
-
-To get the help menu, use the flag `-h`
-```bash
-python3 run_client.py -h
-```
-
-*Note: the same `<ip-address>` and `<port>` parameters must be used when launching the server-side application and the client-side application, because they are IPv4 address and ports of the computer that hosts the server-side application.*
-
-Verify that the client-side program has successfully connected to the server by checking the terminal on the server computer for the message
+Verify that the client-side program has successfully connected to the server by checking the terminal on ToM computer for the message
 ```bash
 Sending replies to [<client_local_ip>, <client_port>]
 Receiving commands from [<client_local_ip>, <client_port>]
