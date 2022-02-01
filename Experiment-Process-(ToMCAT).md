@@ -41,37 +41,37 @@ Receiving commands from [<client_local_ip>, <client_port>]
 
 **IMPORTANT:** Once a task has started, the whole process must be completed. There is no way to go to a specific point in the experiment process. If a problem occurs, please restart the experiment process from the beginning.
 
-*Note: the message `[INFO] JSON failed to decode message` will occasionally be printed on the server terminal. This is a normal and expected behavior that is caused by the network transmitting incomplete data packages, and can be safely ignored. However, if this message is printed continuously (i.e., taking up the whole screen), please go to [trouble shoot page](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Trouble-Shooting) to handle this problem.*
+*Note: the message `[INFO] JSON failed to decode message` will occasionally be printed on ToM computer's terminal. This is a normal and expected behavior that is caused by the network transmitting incomplete data packages, and can be safely ignored. However, if this message is printed continuously (i.e., every line on the terminal), please go to [trouble shoot page](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Trouble-Shooting) to handle this problem.*
 
 ## Finger tapping task
 
-Follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the finger tapping task.
+Once all participants are ready, type the command `close` into the ToM computer's terminal. This will advance all iMacs to the finger tapping task.
 
-The message `[STATUS] Establishing connections` is printed on the server terminal when the finger tapping task ends.
+The message `[STATUS] Establishing connections` is printed on ToM computer's terminal when the finger tapping task ends.
 
 ## Individual affective task
 
-Similar to the finger tapping task, follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Similar to the finger tapping task, follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the individual affective task.
+Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the individual affective task.
 
 The message `[STATUS] Establishing connections` is printed on the server terminal when the individual affective task ends.
 
 ## Team affective task
 
-Similar to the individual affective task, follow the instructions on the client-side program until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Similar to the individual affective task, follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-Server terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into the server terminal that hosts the server-side program. This will advance all client-side programs to the team affective task.
+Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the team affective task.
 
-The message `[STATUS] Establishing connections` is printed on the server terminal when the team affective task ends.
+The message `[STATUS] Establishing connections` is printed on the ToM computer's terminal when the team affective task ends.
 
 ## Competitive ping pong task
 
