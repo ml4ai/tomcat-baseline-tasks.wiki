@@ -84,9 +84,9 @@ python3 run_client_experimenter.py -p 6060 -n 00000
 ```
 then follow the instructions on the experimenter iMac until the message `Please wait for the experimenter for further instructions` shows on the monitor.
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when a client-side program has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
-Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all client-side programs to the competitive ping pong task.
+Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the competitive ping pong task.
 
 The message `[STATUS] Establishing connections` is printed on ToM computer's terminal when the competitive ping pong task ends.
 
