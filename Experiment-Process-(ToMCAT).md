@@ -20,7 +20,7 @@ python3 run_server.py -p 6060
 
 **IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application.
 
-On each participant's iMac's terminal, navigate to the baseline task directory
+On each participant's iMac's terminal (e.g., on Lion, Tiger, and/or Leopard iMacs), navigate to the baseline task directory
 ```bash
 cd ~/Desktop/tomcat-baseline-tasks
 ```
@@ -86,12 +86,13 @@ The message `[STATUS] Establishing connections` is printed on the ToM computer's
 
 Tell the participants to follow the instructions on the iMacs.
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
-
+**IMPORTANT:** If there are odd number of participants, an experimenter must join the competitive ping pong task with one of the participant. Type the following commands on Cheetah iMac's terminal
 ```bash
+cd ~/Desktop/tomcat-baseline-tasks
 python3 run_client_experimenter.py -p 6060 -n 00000
 ```
-then follow the instructions on the experimenter iMac until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
 
