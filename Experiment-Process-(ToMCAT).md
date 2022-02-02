@@ -4,9 +4,9 @@ This is a direct guide for the University of Arizona ToMCAT project. If you are 
 
 ## Tips
 
-To paste a command to ToM computer's terminal, hit `ctrl shift v`.
+To paste a command to ToM computer's terminal, click on ToM computer's terminal and hit `ctrl shift v`.
 
-To copy a command to a clipboard, hit `command c`. To paste a command to iMac's terminal, hit `command v`.
+To copy a command to a clipboard, highlight the command and hit `command c`. To paste a command to iMac's terminal, click on the iMac's terminal and hit `command v`.
 
 ## Start server-side application
 
