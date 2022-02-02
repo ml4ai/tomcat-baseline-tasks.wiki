@@ -2,6 +2,12 @@
 
 This is a direct guide for the University of Arizona ToMCAT project. If you are not part of the University of Arizona ToMCAT project, read the [in-depth guide](https://github.com/ml4ai/tomcat-baseline-tasks/wiki/Experiment-Process) instead for more information.
 
+## Tips
+
+To paste a command to ToM computer's terminal, hit `ctrl shift v`.
+
+To copy a command to a clipboard, hit `command c`. To paste a command to iMac's terminal, hit `command v`.
+
 ## Start server-side application
 
 The server-side application must run **BEFORE** launching client-side application.
