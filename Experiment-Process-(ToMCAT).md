@@ -78,8 +78,7 @@ Tell the participants to follow the instructions on the iMacs.
 
 **IMPORTANT:** If there are odd number of participants, an experimenter must join the competitive ping pong task with one of the participant. Type the following commands on Cheetah iMac's terminal
 ```bash
-cd ~/Desktop/tomcat-baseline-tasks
-python3 run_client_experimenter.py -p 6060 -n 00000
+cd ~/Desktop/tomcat-baseline-tasks && python3 run_client_experimenter.py -p 6060 -n 00000
 ```
 
 ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
@@ -92,12 +91,12 @@ The message `[STATUS] Establishing connections` is printed on ToM computer's ter
 
 Tell the participants to follow the instructions on the iMacs.
 
-Launch the ping pong AI program on any computer's terminal. That computer must be connected to the same network as ToM computer and other iMacs
+Launch the ping pong AI program ToM computer, on a **DIFFERENT** terminal
 ```bash
-python3 run_client_ai.py -p 6060
+cd ~/Desktop/tomcat-baseline-tasks && python3 run_client_ai.py -p 6060
 ```
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
+ToM computer's server terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready (i.e., all participants are waiting for the experimenter for further instructions), type the command `close` into the ToM computer's terminal. This will advance all iMacs to the cooperative ping pong task.
 
