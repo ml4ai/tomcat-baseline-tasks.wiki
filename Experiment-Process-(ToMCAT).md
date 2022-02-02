@@ -81,7 +81,7 @@ Tell the participants to follow the instructions on the iMacs.
 cd ~/Desktop/tomcat-baseline-tasks && python3 run_client_experimenter.py -p 6060 -n 00000
 ```
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
+ToM computer's server terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready (i.e., all participants are waiting for the experimenter for further instructions), type the command `close` into the ToM computer's terminal. This will advance all iMacs to the competitive ping pong task.
 
