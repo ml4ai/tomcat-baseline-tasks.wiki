@@ -76,7 +76,7 @@ The message `[STATUS] Establishing connections` is printed on the ToM computer's
 
 Tell the participants to follow the instructions on the iMacs.
 
-**IMPORTANT:** If there are **ODD** number of participants, an experimenter must join the competitive ping pong task with one of the participant. Type the following commands on Cheetah iMac's terminal
+**IMPORTANT:** If there are **ODD** number of participants, an experimenter must join the competitive ping pong task. Type the following commands on Cheetah iMac's terminal
 ```bash
 cd ~/Desktop/tomcat-baseline-tasks && python3 run_client_experimenter.py -p 6060 -n 00000
 ```
