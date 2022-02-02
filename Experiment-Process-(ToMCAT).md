@@ -6,13 +6,9 @@ This is a direct guide for the University of Arizona ToMCAT project. If you are 
 
 The server-side application must run **BEFORE** launching client-side application.
 
-On ToM computer's terminal, navigate to the baseline task directory
-```bash
-cd ~/Desktop/tomcat-baseline-tasks
-```
-
 Launch the server application by typing the following commands on the ToM computer's terminal
 ```bash
+cd ~/Desktop/tomcat-baseline-tasks
 python3 run_server.py -p 6060
 ```
 
