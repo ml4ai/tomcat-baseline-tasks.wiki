@@ -18,7 +18,12 @@ python3 run_server.py -p 6060
 
 ## Start client-side application
 
-**IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application. 
+**IMPORTANT:** Launch the client-side application **AFTER** launching the server-side application.
+
+On each participant's iMac's terminal, navigate to the baseline task directory
+```bash
+cd ~/Desktop/tomcat-baseline-tasks
+```
 
 Launch the client application on each participant's iMac by typing the following command on the iMac's terminal
 ```bash
@@ -49,9 +54,9 @@ Receiving commands from [<participant_id>, <client_local_ip>, <client_port>]
 
 ## Finger tapping task
 
-Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Tell the participants to follow the instructions on the iMacs.
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready, type the command `close` into the ToM computer's terminal. This will advance all iMacs to the finger tapping task.
 
@@ -59,9 +64,9 @@ The message `[STATUS] Establishing connections` is printed on ToM computer's ter
 
 ## Individual affective task
 
-Similar to the finger tapping task, follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Tell the participants to follow the instructions on the iMacs.
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the individual affective task.
 
@@ -69,9 +74,9 @@ The message `[STATUS] Establishing connections` is printed on the server termina
 
 ## Team affective task
 
-Similar to the individual affective task, follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Tell the participants to follow the instructions on the iMacs.
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the team affective task.
 
@@ -79,9 +84,9 @@ The message `[STATUS] Establishing connections` is printed on the ToM computer's
 
 ## Competitive ping pong task
 
-Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Tell the participants to follow the instructions on the iMacs.
 
-If there are odd number of participants, launch the client-side experimenter program on an unused iMac by typing the following command into that iMac's terminal
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 ```bash
 python3 run_client_experimenter.py -p 6060 -n 00000
@@ -96,14 +101,14 @@ The message `[STATUS] Establishing connections` is printed on ToM computer's ter
 
 ## Cooperative ping pong task
 
-Follow the instructions on the iMacs until the message `Please wait for the experimenter for further instructions` shows on the monitor.
+Tell the participants to follow the instructions on the iMacs.
 
 Launch the ping pong AI program on any computer's terminal. That computer must be connected to the same network as ToM computer and other iMacs
 ```bash
 python3 run_client_ai.py -p 6060
 ```
 
-ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac has reached the wait-for-experimenter message above.
+ToM computer's terminal displays the message `[INFO] Client <participant_name> is ready` when an iMac shows the wait-for-experimenter message `Please wait for the experimenter for further instructions` on the monitor.
 
 Once all participants are ready, type the command `close` into ToM computer's terminal. This will advance all iMacs to the cooperative ping pong task.
 
