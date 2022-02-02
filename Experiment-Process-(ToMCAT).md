@@ -4,13 +4,17 @@ This is a direct guide for the University of Arizona ToMCAT project. If you are 
 
 ## Start server-side application
 
-The server-side application must run **BEFORE** launching client-side application. Launch the server application by typing the following commands on the ToM computer's terminal
+The server-side application must run **BEFORE** launching client-side application.
 
+On ToM computer's terminal, navigate to the baseline task directory
+```bash
+cd ~/Desktop/tomcat-baseline-tasks
+```
+
+Launch the server application by typing the following commands on the ToM computer's terminal
 ```bash
 python3 run_server.py -p 6060
 ```
-
-**IMPORTANT:** Ensure that both port and port + 1 (e.g., 6060 and 6061) are both available on the ToM computer. The server application uses two channels to communicate with each client.
 
 ## Start client-side application
 
@@ -32,7 +36,7 @@ python3 run_client.py -p 6060 -n 01234
 Verify that the client-side program has successfully connected to the server by checking the terminal on ToM computer for the following messages
 ```bash
 Sending replies to [<client_local_ip>, <client_port>]
-Receiving commands from [<client_local_ip>, <client_port>]
+Receiving commands from [<participant_id>, <client_local_ip>, <client_port>]
 ```
 
 # Run the experiment
